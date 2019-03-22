@@ -1,5 +1,15 @@
 # Devlog for Prototype01
 
+## March 20th, 2019
+Hey, some movement! I started having problems with love2d right after my previous update almost a year ago now, and pretty much dropped the project altogether. I recently got things to work the way I wanted them to again, plus the love2d wiki seems to be a bit more stable, so I started doing some stuff!
+First update now was to implement some super basic collision detection. And good golly, this is super basic.
+Some things to do in the future to expand on this:
+- Combine collision boxes into rectangles (right now they are all 16x16 boxes)
+- Friction of some kind, meaning you should be able to walk along a wall by inputting a diagonal direction.
+- Separating into its own function and simplifying it more.
+
+The next thing I want to do is to work on gamestates and get a super basic menu going. Should be simple enough!
+
 ## May 25th, 2018
 
 I decided to actually write some stuff about this that isn't just a generic and under-explained commit message, so I can keep a log of my thoughts on this as it moves forward. I'm pretty happy with my progress so far. This project is a reboot of a project I started a while ago, but got stuck on a particular problem and gave up way too fast. This time I'm not giving up.
