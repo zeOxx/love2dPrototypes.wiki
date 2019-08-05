@@ -1,5 +1,8 @@
 # Devlog for Prototype01
 
+## August 3rd, 2019
+Finally finished off most of the rudimentary menu code today. Not much to say really, other than the game finally has a menu with working buttons!
+
 ## March 20th, 2019
 Hey, some movement! I started having problems with love2d right after my previous update almost a year ago now, and pretty much dropped the project altogether. I recently got things to work the way I wanted them to again, plus the love2d wiki seems to be a bit more stable, so I started doing some stuff!
 First update now was to implement some super basic collision detection. And good golly, this is super basic.
