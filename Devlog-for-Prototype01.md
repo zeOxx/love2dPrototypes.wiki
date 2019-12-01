@@ -1,5 +1,3 @@
-# Devlog for Prototype01
-
 ## August 3rd, 2019
 Finally finished off most of the rudimentary menu code today. Not much to say really, other than the game finally has a menu with working buttons!
 
