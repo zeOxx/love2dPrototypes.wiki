@@ -1,3 +1,6 @@
+## December 1st, 2019
+More activity! This update is mostly me rewriting some things and starting the very basic editor. Still not done, but atleast there is a taskbar with some buttons now!
+
 ## August 3rd, 2019
 Finally finished off most of the rudimentary menu code today. Not much to say really, other than the game finally has a menu with working buttons!
 
